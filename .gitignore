@@ -1,0 +1,27 @@
+# Environment variables & secrets
+.env
+*.env
+
+# Python cache & build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.virtualenvs/
+.venv/
+env/
+
+# IDE & System files
+.vscode/
+.idea/
+.DS_Store
+.gemini/
+
+# Database & Generated outputs
+aegis.db
+risk_register.json
+meeting_minutes.md
+radar_chart.html
